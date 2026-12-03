@@ -15,7 +15,7 @@
   <link rel="icon" type="image/svg+xml" href="assets/ce186.svg">
   <link rel="preload" href="assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/instrument-serif-italic-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=cef185ed">
 </head>
 <body id="top">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -27,10 +27,11 @@
         <span class="campus">UC Berkeley</span>
       </a>
       <nav aria-label="Showcase navigation">
-        <a href="#event">Event details</a>
+        <a href="#event" aria-label="Event details">Event<span class="nav-detail"> details</span></a>
         <a href="#projects">Projects</a>
         <a href="#judges">Judges</a>
         <a href="#awards">Awards</a>
+        <a href="#instructors">Instructors</a>
       </nav>
     </div>
   </header>
@@ -327,6 +328,27 @@
             <h3>People’s Choice</h3>
           </li>
         </ul>
+      </div>
+    </section>
+
+    <section id="instructors" class="section" aria-labelledby="instructors-title">
+      <div class="wrap instructors">
+        <h2 id="instructors-title">Instructors</h2>
+        <figure class="instructor">
+          <span class="portrait">
+            <img src="assets/instructors/scott-moura.webp" alt="" width="400" height="400" loading="lazy">
+          </span>
+          <figcaption>
+            <strong>Professor Scott Moura</strong>
+            <small>Photo by Adam Lau/Berkeley Engineering</small>
+          </figcaption>
+        </figure>
+        <figure class="instructor">
+          <span class="portrait">
+            <img src="assets/instructors/nico-portilla-villota.webp" alt="" width="188" height="188" loading="lazy">
+          </span>
+          <figcaption><strong>Nico Portilla Villota</strong></figcaption>
+        </figure>
       </div>
     </section>
   </main>
