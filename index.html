@@ -1,282 +1,424 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Design of IoT for Smart Cities - Final Project Presentations</title>
-    <link rel="stylesheet" href="styles.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#153e3b">
+  <title>Design of IoT for Smart Cities Showcase | CE 186 · UC Berkeley</title>
+  <meta name="description" content="Meet nine Berkeley student teams at the CE 186 showcase. Monday, December 7, 2026, 2:00–3:30 p.m. Pacific in Jacobs Hall, Room 310.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Design of IoT for Smart Cities Showcase">
+  <meta property="og:description" content="December 7, 2026 · 2:00–3:30 p.m. Pacific · Jacobs Hall, Room 310 · UC Berkeley">
+  <meta property="og:url" content="https://scott-moura.github.io/ce186/">
+  <meta property="og:image" content="https://scott-moura.github.io/ce186/assets/CE186-NewBanner.png">
+  <meta property="og:image:alt" content="CE 186's illustrated smart-city skyline with connected buildings, trees, and a windmill.">
+  <link rel="icon" type="image/svg+xml" href="assets/ce186.svg">
+  <link rel="preload" href="assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/instrument-serif-italic-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
 </head>
-<body>
-    <header>
-        <nav>
-            <div class="logo">IoT for Smart Cities</div>
-            <ul class="nav-links">
-                <li><a href="#hero">Home</a></li>
-                <li><a href="#schedule">Schedule</a></li>
-                <li><a href="#judges">Judges</a></li>
-                <li><a href="#awards">Awards</a></li>
-                <li><a href="#projects">Projects</a></li>
-            </ul>
-            <div class="burger">
-                <div class="line1"></div>
-                <div class="line2"></div>
-                <div class="line3"></div>
-            </div>
-        </nav>
-    </header>
-
-    <section id="hero" class="hero">
-        <div class="hero-content">
-            <h1>Final Project Presentations</h1>
-            <h2>Design of IoT for Smart Cities</h2>
-            <p>Showcasing innovative solutions for the infrastructure of tomorrow</p>
-            <a href="#schedule" class="btn">View Schedule</a>
-        </div>
-        <div class="hero-visual">
-            <div class="circle circle1"></div>
-            <div class="circle circle2"></div>
-            <div class="circle circle3"></div>
-        </div>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="brand" href="#top" aria-label="CE 186 showcase home">
+        <img src="assets/ce186.svg" alt="" width="34" height="34">
+        <span class="course">CE 186</span>
+        <span class="campus">UC Berkeley</span>
+      </a>
+      <nav aria-label="Showcase navigation">
+        <a href="#event">Event details</a>
+        <a href="#projects">Projects</a>
+        <a href="#judges">Judges</a>
+        <a href="#awards">Awards</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <section class="hero" aria-labelledby="showcase-title">
+      <div class="hero-type wrap">
+        <h1 id="showcase-title">
+          <span class="title-prefix">Design of IoT for</span>
+          <span class="title-main">Smart Cities <em>Showcase</em></span>
+        </h1>
+        <p>Nine Berkeley teams pitch connected devices for city life, from safer bike rides to smarter energy use.</p>
+        <a class="primary-link" href="#projects">Explore the projects <svg class="icon" aria-hidden="true" focusable="false"><use href="#arrow-down"></use></svg></a>
+      </div>
+      <div class="skyline">
+        <img src="assets/CE186-NewBanner.png" width="1500" height="396" fetchpriority="high"
+             alt="An illustrated city of connected buildings, trees, and a windmill, with sensor pins above its skyline.">
+      </div>
     </section>
 
-    <section id="schedule" class="schedule">
-        <div class="container">
-            <h2 class="section-title">Schedule</h2>
-            <div class="timeline">
-                <div class="timeline-item">
-                    <div class="time">9:00 AM</div>
-                    <div class="event">
-                        <h3>Opening Remarks</h3>
-                        <p>Welcome address by course instructor</p>
-                    </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="time">9:30 AM</div>
-                    <div class="event">
-                        <h3>Project Group 1</h3>
-                        <p>Smart Traffic Management System</p>
-                    </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="time">10:15 AM</div>
-                    <div class="event">
-                        <h3>Project Group 2</h3>
-                        <p>Urban Air Quality Monitoring Network</p>
-                    </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="time">11:00 AM</div>
-                    <div class="event">
-                        <h3>Coffee Break</h3>
-                        <p>Networking opportunity</p>
-                    </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="time">11:30 AM</div>
-                    <div class="event">
-                        <h3>Project Group 3</h3>
-                        <p>Smart Water Management Solution</p>
-                    </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="time">12:15 PM</div>
-                    <div class="event">
-                        <h3>Project Group 4</h3>
-                        <p>Intelligent Public Transportation System</p>
-                    </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="time">1:00 PM</div>
-                    <div class="event">
-                        <h3>Lunch Break</h3>
-                        <p>Catered lunch for all attendees</p>
-                    </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="time">2:00 PM</div>
-                    <div class="event">
-                        <h3>Judges Deliberation</h3>
-                        <p>Closed session for judges</p>
-                    </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="time">3:00 PM</div>
-                    <div class="event">
-                        <h3>Awards Ceremony</h3>
-                        <p>Announcement of winners</p>
-                    </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="time">4:00 PM</div>
-                    <div class="event">
-                        <h3>Closing Remarks</h3>
-                        <p>Final thoughts and future directions</p>
-                    </div>
-                </div>
-            </div>
+    <section id="event" class="event" aria-labelledby="event-title">
+      <h2 class="visually-hidden" id="event-title">Event details</h2>
+      <dl class="wrap event-details">
+        <div class="event-detail">
+          <dt><svg class="icon" aria-hidden="true" focusable="false"><use href="#calendar-days"></use></svg><span>Date</span></dt>
+          <dd><time datetime="2026-12-07">December 7, 2026</time><small>Monday</small></dd>
         </div>
+        <div class="event-detail">
+          <dt><svg class="icon" aria-hidden="true" focusable="false"><use href="#clock-3"></use></svg><span>Time</span></dt>
+          <dd><time datetime="2026-12-07T14:00:00-08:00">2:00</time>–<time datetime="2026-12-07T15:30:00-08:00">3:30 p.m.</time><small>Pacific time</small></dd>
+        </div>
+        <div class="event-detail">
+          <dt><svg class="icon" aria-hidden="true" focusable="false"><use href="#map-pin"></use></svg><span>Location</span></dt>
+          <dd><a href="https://jacobsinstitute.berkeley.edu/connect/visit/" aria-label="Directions to Jacobs Hall, Room 310">Jacobs Hall, Room 310 <svg class="icon" aria-hidden="true" focusable="false"><use href="#arrow-up-right"></use></svg></a><small>2530 Ridge Road, Berkeley</small></dd>
+        </div>
+      </dl>
     </section>
 
-    <section id="judges" class="judges">
-        <div class="container">
-            <h2 class="section-title">Meet Our Judges</h2>
-            <div class="judges-grid">
-                <div class="judge-card">
-                    <div class="judge-img placeholder"></div>
-                    <h3>Dr. Sarah Chen</h3>
-                    <p class="judge-title">Chief Innovation Officer, Smart City Solutions</p>
-                    <p>Expert in urban infrastructure and IoT integration</p>
-                </div>
-                <div class="judge-card">
-                    <div class="judge-img placeholder"></div>
-                    <h3>Prof. James Wilson</h3>
-                    <p class="judge-title">Director, Center for Urban Technology</p>
-                    <p>Pioneering researcher in smart infrastructure systems</p>
-                </div>
-                <div class="judge-card">
-                    <div class="judge-img placeholder"></div>
-                    <h3>Eng. Maria Rodriguez</h3>
-                    <p class="judge-title">Lead Engineer, City Planning Department</p>
-                    <p>Specialist in implementing IoT solutions at city scale</p>
-                </div>
-                <div class="judge-card">
-                    <div class="judge-img placeholder"></div>
-                    <h3>Dr. Robert Kim</h3>
-                    <p class="judge-title">Founder, TechInfra Ventures</p>
-                    <p>Investor in emerging smart city technologies</p>
-                </div>
+    <section id="projects" class="section projects" aria-labelledby="projects-title">
+      <div class="wrap">
+        <header class="section-heading">
+          <h2 id="projects-title">Project lineup</h2>
+          <p class="order-note"><svg class="icon" aria-hidden="true" focusable="false"><use href="#list-ordered"></use></svg> In presentation order</p>
+        </header>
+        <ol class="project-grid" role="list">
+          <li class="project tone-aqua">
+            <div class="project-strip">
+              <span class="pitch">Pitch <strong>01</strong></span>
+              <img src="assets/projects/pipes.svg" width="96" height="64" alt="" loading="lazy">
             </div>
-        </div>
+            <div class="project-copy">
+              <h3>PIPES</h3>
+              <p class="tagline">Passive Inspection of Pipelines via Electromagnetic Sensing</p>
+              <div class="roster">
+                <h4>Team 9</h4>
+                <p>Yehia Samy Sayed Abdelhafez, Nathan Robart Le Gouguec, Natacha Durac, Eileen Hwang</p>
+              </div>
+            </div>
+          </li>
+          <li class="project tone-leaf">
+            <div class="project-strip">
+              <span class="pitch">Pitch <strong>02</strong></span>
+              <img src="assets/projects/broomphant.svg" width="96" height="64" alt="" loading="lazy">
+            </div>
+            <div class="project-copy">
+              <h3>Broomphant</h3>
+              <p class="tagline">We Make Leaves Irrelephant</p>
+              <div class="roster">
+                <h4>Team 1</h4>
+                <p>Suvrath Arvind, Yuao Zhang, Hinson CH Yuen, Vivian Huang, Dongli Jin (Silas/Tony)</p>
+              </div>
+            </div>
+          </li>
+          <li class="project tone-amber">
+            <div class="project-strip">
+              <span class="pitch">Pitch <strong>03</strong></span>
+              <img src="assets/projects/rendezbus.svg" width="96" height="64" alt="" loading="lazy">
+            </div>
+            <div class="project-copy">
+              <h3>Rendezbus</h3>
+              <p class="tagline">Right Place. Right Time. Right Ride</p>
+              <div class="roster">
+                <h4>Team 2</h4>
+                <p>Anna Lee, Claire Beaudin, Donghun Kang, Leander Neubronner, Sean Choo</p>
+              </div>
+            </div>
+          </li>
+          <li class="project tone-peach">
+            <div class="project-strip">
+              <span class="pitch">Pitch <strong>04</strong></span>
+              <img src="assets/projects/veloguard.svg" width="96" height="64" alt="" loading="lazy">
+            </div>
+            <div class="project-copy">
+              <h3>VeloGuard</h3>
+              <p class="tagline">Protecting Every Ride. See More. Ride Safer.</p>
+              <div class="roster">
+                <h4>Team 3</h4>
+                <p>Mathilda Liao, Lanhui Su, Martha Martinez, Emily Galindez, Chandiya Devi Selvaraj</p>
+              </div>
+            </div>
+          </li>
+          <li class="project tone-aqua">
+            <div class="project-strip">
+              <span class="pitch">Pitch <strong>05</strong></span>
+              <img src="assets/projects/walker-talker.svg" width="96" height="64" alt="" loading="lazy">
+            </div>
+            <div class="project-copy">
+              <h3>Walker Talker 9000</h3>
+              <p class="tagline">Smart Walker for Independent Living</p>
+              <div class="roster">
+                <h4>Team 7</h4>
+                <p>Rebecca Wang, Ela Ismen, Eric Schmidtke, Jens Myhre Svinsas</p>
+              </div>
+            </div>
+          </li>
+          <li class="project tone-amber">
+            <div class="project-strip">
+              <span class="pitch">Pitch <strong>06</strong></span>
+              <img src="assets/projects/consafe.svg" width="96" height="64" alt="" loading="lazy">
+            </div>
+            <div class="project-copy">
+              <h3>ConSafe</h3>
+              <p class="tagline">Safer Construction for the People</p>
+              <div class="roster">
+                <h4>Team 8</h4>
+                <p>Euphony Zhou, Vanessa Lievanos Gutierrez, Aidan Mintzer, Ella Separovich, Luke Andrade</p>
+              </div>
+            </div>
+          </li>
+          <li class="project tone-leaf">
+            <div class="project-strip">
+              <span class="pitch">Pitch <strong>07</strong></span>
+              <img src="assets/projects/smarte.svg" width="96" height="64" alt="" loading="lazy">
+            </div>
+            <div class="project-copy">
+              <h3>SmartE</h3>
+              <p class="tagline">Solar Optimized</p>
+              <div class="roster">
+                <h4>Team 6</h4>
+                <p>Aaron Saliman, Theo Kramer, Kevin Aday, Robert Ivan Lopez, Aung Kaung Myat</p>
+              </div>
+            </div>
+          </li>
+          <li class="project tone-peach">
+            <div class="project-strip">
+              <span class="pitch">Pitch <strong>08</strong></span>
+              <img src="assets/projects/youtility.svg" width="96" height="64" alt="" loading="lazy">
+            </div>
+            <div class="project-copy">
+              <h3>Youtility</h3>
+              <p class="tagline">Power to the People</p>
+              <div class="roster">
+                <h4>Team 4</h4>
+                <p>EJ Palacios, Matthew Lieberman, Arun Sharma, Gagik Aghajanyan, Julia Jung</p>
+              </div>
+            </div>
+          </li>
+          <li class="project tone-aqua">
+            <div class="project-strip">
+              <span class="pitch">Pitch <strong>09</strong></span>
+              <img src="assets/projects/watts-up.svg" width="96" height="64" alt="" loading="lazy">
+            </div>
+            <div class="project-copy">
+              <h3>Watt's Up</h3>
+              <p class="tagline">Know Where Your Power Goes</p>
+              <div class="roster">
+                <h4>Team 5</h4>
+                <p>Mohammed Adel Al Mishri, Jiayu (carl) Chen, Rodolphe Reynard, Ryan Serra, Jiajun Xia</p>
+              </div>
+            </div>
+          </li>
+        </ol>
+      </div>
     </section>
 
-    <section id="awards" class="awards">
-        <div class="container">
-            <h2 class="section-title">Awards</h2>
-            <div class="awards-grid">
-                <div class="award-card gold">
-                    <div class="award-icon">
-                        <i class="fas fa-trophy"></i>
-                    </div>
-                    <h3>Gold Innovation Award</h3>
-                    <p>For the most innovative and impactful project</p>
-                    <div class="prize">$1,000 Prize</div>
-                </div>
-                <div class="award-card teal">
-                    <div class="award-icon">
-                        <i class="fas fa-lightbulb"></i>
-                    </div>
-                    <h3>Technical Excellence</h3>
-                    <p>For outstanding technical implementation</p>
-                    <div class="prize">$750 Prize</div>
-                </div>
-                <div class="award-card red">
-                    <div class="award-icon">
-                        <i class="fas fa-users"></i>
-                    </div>
-                    <h3>Social Impact Award</h3>
-                    <p>For projects addressing critical urban challenges</p>
-                    <div class="prize">$750 Prize</div>
-                </div>
-                <div class="award-card">
-                    <div class="award-icon">
-                        <i class="fas fa-star"></i>
-                    </div>
-                    <h3>People's Choice</h3>
-                    <p>Voted by attendees during the presentation day</p>
-                    <div class="prize">$500 Prize</div>
-                </div>
-            </div>
-        </div>
+    <section id="judges" class="section judges" aria-labelledby="judges-title">
+      <div class="wrap">
+        <header class="section-heading">
+          <h2 id="judges-title">Meet the judges</h2>
+        </header>
+        <ul class="judges-list" role="list">
+          <li class="judge">
+            <a class="profile" href="https://www.linkedin.com/in/asbah-wasim/" aria-label="Asbah Wasim on LinkedIn">
+              <span class="portrait">
+                <img src="assets/judges/asbah-wasim.webp" alt="" width="144" height="144" loading="lazy">
+                <span class="network-mark" aria-hidden="true">in</span>
+              </span>
+              <span class="judge-name">Asbah Wasim</span>
+            </a>
+            <p>California Department of Technology</p>
+          </li>
+          <li class="judge">
+            <a class="profile" href="https://www.linkedin.com/in/tengzeng96/" aria-label="Teng Zeng on LinkedIn">
+              <span class="portrait">
+                <img src="assets/judges/teng-zeng.webp" alt="" width="144" height="144" loading="lazy">
+                <span class="network-mark" aria-hidden="true">in</span>
+              </span>
+              <span class="judge-name">Teng Zeng</span>
+            </a>
+            <p>Redwood Materials</p>
+          </li>
+          <li class="judge">
+            <a class="profile" href="https://www.linkedin.com/in/olga-kavvada/" aria-label="Olga Kavvada on LinkedIn">
+              <span class="portrait">
+                <img src="assets/judges/olga-kavvada.webp" alt="" width="144" height="144" loading="lazy">
+                <span class="network-mark" aria-hidden="true">in</span>
+              </span>
+              <span class="judge-name">Olga Kavvada</span>
+            </a>
+            <p>PG&amp;E</p>
+          </li>
+          <li class="judge">
+            <a class="profile" href="https://www.linkedin.com/in/ipsita-banerjee-4082b714/" aria-label="Ipsita Banerjee on LinkedIn">
+              <span class="portrait">
+                <img src="assets/judges/ipsita-banerjee.webp" alt="" width="144" height="144" loading="lazy">
+                <span class="network-mark" aria-hidden="true">in</span>
+              </span>
+              <span class="judge-name">Ipsita Banerjee</span>
+            </a>
+            <p>UC Berkeley SafeTREC</p>
+          </li>
+          <li class="judge">
+            <a class="profile" href="https://www.linkedin.com/in/armandodomingos/" aria-label="Armando Domingos on LinkedIn">
+              <span class="portrait">
+                <img src="assets/judges/armando-domingos.webp" alt="" width="144" height="144" loading="lazy">
+                <span class="network-mark" aria-hidden="true">in</span>
+              </span>
+              <span class="judge-name">Armando Domingos</span>
+            </a>
+            <p>Meta</p>
+          </li>
+          <li class="judge">
+            <a class="profile" href="https://www.linkedin.com/in/lazlo-paul/" aria-label="Lazlo Paul on LinkedIn">
+              <span class="portrait">
+                <img src="assets/judges/lazlo-paul.webp" alt="" width="144" height="144" loading="lazy">
+                <span class="network-mark" aria-hidden="true">in</span>
+              </span>
+              <span class="judge-name">Lazlo Paul</span>
+            </a>
+            <p>Lawrence Berkeley National Laboratory</p>
+          </li>
+          <li class="judge">
+            <a class="profile" href="https://www.linkedin.com/in/aysetugbaozturk/" aria-label="Tugba Ozturk on LinkedIn">
+              <span class="portrait">
+                <img src="assets/judges/tugba-ozturk.webp" alt="" width="144" height="144" loading="lazy">
+                <span class="network-mark" aria-hidden="true">in</span>
+              </span>
+              <span class="judge-name">Tugba Ozturk</span>
+            </a>
+            <p>Gridmatic</p>
+          </li>
+        </ul>
+      </div>
     </section>
 
-    <section id="projects" class="projects">
-        <div class="container">
-            <h2 class="section-title">Featured Projects</h2>
-            <div class="projects-grid">
-                <div class="project-card">
-                    <div class="project-img placeholder"></div>
-                    <h3>Smart Traffic Management System</h3>
-                    <p>An intelligent traffic light system that adapts to real-time traffic conditions using IoT sensors and machine learning algorithms.</p>
-                    <div class="project-team">Team: Alex, Jamie, Taylor, Morgan</div>
-                </div>
-                <div class="project-card">
-                    <div class="project-img placeholder"></div>
-                    <h3>Urban Air Quality Monitoring Network</h3>
-                    <p>A distributed network of low-cost air quality sensors providing real-time pollution data to citizens and city officials.</p>
-                    <div class="project-team">Team: Jordan, Casey, Riley, Quinn</div>
-                </div>
-                <div class="project-card">
-                    <div class="project-img placeholder"></div>
-                    <h3>Smart Water Management Solution</h3>
-                    <p>IoT-enabled water monitoring system that detects leaks, measures quality, and optimizes distribution in urban water networks.</p>
-                    <div class="project-team">Team: Sam, Avery, Dakota, Hayden</div>
-                </div>
-                <div class="project-card">
-                    <div class="project-img placeholder"></div>
-                    <h3>Intelligent Public Transportation System</h3>
-                    <p>A comprehensive solution for optimizing public transit routes based on real-time demand and traffic conditions.</p>
-                    <div class="project-team">Team: Charlie, Finley, Skyler, Drew</div>
-                </div>
-            </div>
-        </div>
+    <section id="awards" class="section awards" aria-labelledby="awards-title">
+      <div class="wrap">
+        <header class="section-heading">
+          <h2 id="awards-title">Showcase awards</h2>
+        </header>
+        <ul class="awards-list" role="list">
+          <li class="award tone-aqua">
+            <span class="medal" aria-hidden="true">
+              <span class="medal-ribbons"></span>
+              <span class="medal-face"><svg class="icon" aria-hidden="true" focusable="false"><use href="#presentation"></use></svg></span>
+            </span>
+            <h3>Best Presentation</h3>
+          </li>
+          <li class="award tone-peach">
+            <span class="medal" aria-hidden="true">
+              <span class="medal-ribbons"></span>
+              <span class="medal-face"><svg class="icon" aria-hidden="true" focusable="false"><use href="#cpu"></use></svg></span>
+            </span>
+            <h3>Best Prototype</h3>
+          </li>
+          <li class="award tone-leaf">
+            <span class="medal" aria-hidden="true">
+              <span class="medal-ribbons"></span>
+              <span class="medal-face"><svg class="icon" aria-hidden="true" focusable="false"><use href="#sprout"></use></svg></span>
+            </span>
+            <h3>Best Impact</h3>
+          </li>
+          <li class="award tone-amber">
+            <span class="medal" aria-hidden="true">
+              <span class="medal-ribbons"></span>
+              <span class="medal-face"><svg class="icon" aria-hidden="true" focusable="false"><use href="#trophy"></use></svg></span>
+            </span>
+            <h3>Judge’s Top Choice</h3>
+          </li>
+          <li class="award tone-lavender">
+            <span class="medal" aria-hidden="true">
+              <span class="medal-ribbons"></span>
+              <span class="medal-face"><svg class="icon" aria-hidden="true" focusable="false"><use href="#heart-handshake"></use></svg></span>
+            </span>
+            <h3>People’s Choice</h3>
+          </li>
+        </ul>
+      </div>
     </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="footer-brand">
+        <img src="assets/ce186.svg" alt="" width="42" height="42" loading="lazy">
+        <div><strong>CE 186 <span>·</span> Fall 2026</strong><p>Civil &amp; Environmental Engineering, UC Berkeley</p></div>
+      </div>
+      <a href="#top">Back to top <svg class="icon" aria-hidden="true" focusable="false"><use href="#arrow-up"></use></svg></a>
+    </div>
+  </footer>
 
-    <footer>
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-logo">
-                    <h3>Design of IoT for Smart Cities</h3>
-                    <p>Final Project Presentations</p>
-                </div>
-                <div class="footer-links">
-                    <h4>Quick Links</h4>
-                    <ul>
-                        <li><a href="#hero">Home</a></li>
-                        <li><a href="#schedule">Schedule</a></li>
-                        <li><a href="#judges">Judges</a></li>
-                        <li><a href="#awards">Awards</a></li>
-                        <li><a href="#projects">Projects</a></li>
-                    </ul>
-                </div>
-                <div class="footer-contact">
-                    <h4>Contact</h4>
-                    <p><i class="fas fa-envelope"></i> iot.course@university.edu</p>
-                    <p><i class="fas fa-map-marker-alt"></i> Engineering Building, Room 305</p>
-                    <p><i class="fas fa-calendar"></i> May 15, 2025</p>
-                </div>
-            </div>
-            <div class="footer-bottom">
-                <p>&copy; 2025 Design of IoT for Smart Cities Course. All rights reserved.</p>
-            </div>
-        </div>
-    </footer>
-
-    <script>
-        // Simple JavaScript for mobile navigation toggle
-        const burger = document.querySelector('.burger');
-        const nav = document.querySelector('.nav-links');
-        
-        burger.addEventListener('click', () => {
-            nav.classList.toggle('nav-active');
-            burger.classList.toggle('toggle');
-        });
-
-        // Smooth scrolling for navigation links
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function (e) {
-                e.preventDefault();
-                document.querySelector(this.getAttribute('href')).scrollIntoView({
-                    behavior: 'smooth'
-                });
-                // Close mobile menu if open
-                if (nav.classList.contains('nav-active')) {
-                    nav.classList.remove('nav-active');
-                    burger.classList.remove('toggle');
-                }
-            });
-        });
-    </script>
+  <!-- Local symbol definitions keep every icon available when the page is opened offline. -->
+  <svg class="symbol-defs" xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" focusable="false">
+    <symbol id="presentation" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M2 3h20" />
+      <path d="M21 3v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V3" />
+      <path d="m7 21 5-5 5 5" />
+    </symbol>
+    <symbol id="cpu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 20v2" />
+      <path d="M12 2v2" />
+      <path d="M17 20v2" />
+      <path d="M17 2v2" />
+      <path d="M2 12h2" />
+      <path d="M2 17h2" />
+      <path d="M2 7h2" />
+      <path d="M20 12h2" />
+      <path d="M20 17h2" />
+      <path d="M20 7h2" />
+      <path d="M7 20v2" />
+      <path d="M7 2v2" />
+      <rect x="4" y="4" width="16" height="16" rx="2" />
+      <rect x="8" y="8" width="8" height="8" rx="1" />
+    </symbol>
+    <symbol id="sprout" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M14 9.536V7a4 4 0 0 1 4-4h1.5a.5.5 0 0 1 .5.5V5a4 4 0 0 1-4 4 4 4 0 0 0-4 4c0 2 1 3 1 5a5 5 0 0 1-1 3" />
+      <path d="M4 9a5 5 0 0 1 8 4 5 5 0 0 1-8-4" />
+      <path d="M5 21h14" />
+    </symbol>
+    <symbol id="trophy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M10 14.66v1.626a2 2 0 0 1-.976 1.696A5 5 0 0 0 7 21.978" />
+      <path d="M14 14.66v1.626a2 2 0 0 0 .976 1.696A5 5 0 0 1 17 21.978" />
+      <path d="M18 9h1.5a1 1 0 0 0 0-5H18" />
+      <path d="M4 22h16" />
+      <path d="M6 9a6 6 0 0 0 12 0V3a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1z" />
+      <path d="M6 9H4.5a1 1 0 0 1 0-5H6" />
+    </symbol>
+    <symbol id="heart-handshake" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M19.414 14.414C21 12.828 22 11.5 22 9.5a5.5 5.5 0 0 0-9.591-3.676.6.6 0 0 1-.818.001A5.5 5.5 0 0 0 2 9.5c0 2.3 1.5 4 3 5.5l5.535 5.362a2 2 0 0 0 2.879.052 2.12 2.12 0 0 0-.004-3 2.124 2.124 0 1 0 3-3 2.124 2.124 0 0 0 3.004 0 2 2 0 0 0 0-2.828l-1.881-1.882a2.41 2.41 0 0 0-3.409 0l-1.71 1.71a2 2 0 0 1-2.828 0 2 2 0 0 1 0-2.828l2.823-2.762" />
+    </symbol>
+    <symbol id="calendar-days" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M8 2v4" />
+      <path d="M16 2v4" />
+      <rect width="18" height="18" x="3" y="4" rx="2" />
+      <path d="M3 10h18" />
+      <path d="M8 14h.01" />
+      <path d="M12 14h.01" />
+      <path d="M16 14h.01" />
+      <path d="M8 18h.01" />
+      <path d="M12 18h.01" />
+      <path d="M16 18h.01" />
+    </symbol>
+    <symbol id="clock-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="12" cy="12" r="10" />
+      <path d="M12 6v6h4" />
+    </symbol>
+    <symbol id="map-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
+      <circle cx="12" cy="10" r="3" />
+    </symbol>
+    <symbol id="arrow-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 5v14" />
+      <path d="m19 12-7 7-7-7" />
+    </symbol>
+    <symbol id="arrow-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="m5 12 7-7 7 7" />
+      <path d="M12 19V5" />
+    </symbol>
+    <symbol id="arrow-up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M7 7h10v10" />
+      <path d="M7 17 17 7" />
+    </symbol>
+    <symbol id="list-ordered" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M11 5h10" />
+      <path d="M11 12h10" />
+      <path d="M11 19h10" />
+      <path d="M4 4h1v5" />
+      <path d="M4 9h2" />
+      <path d="M6.5 20H3.4c0-1 2.6-1.925 2.6-3.5a1.5 1.5 0 0 0-2.6-1.02" />
+    </symbol>
+  </svg>
 </body>
 </html>
