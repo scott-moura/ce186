@@ -17,6 +17,7 @@ The skyline is the supplied CE 186 course banner. The project illustrations repr
 | Asbah Wasim | [UC Berkeley Data 100](https://ds100.org/su23/staff/) |
 | Teng Zeng | [Berkeley eCAL](https://ecal.studentorg.berkeley.edu/team.html) |
 | Olga Kavvada | [Olga Kavvada’s professional website](https://okavvada.github.io/) |
+| Max Morrison | [UC Berkeley eCAL portrait](https://ecal.studentorg.berkeley.edu/pics/ecal-team/max-morrison.jpg) |
 | Ipsita Banerjee | [UC Berkeley SafeTREC](https://safetrec.berkeley.edu/node/1272) |
 | Armando Domingos | [Berkeley eCAL](https://ecal.studentorg.berkeley.edu/team.html) |
 | Lazlo Paul | [Berkeley Lab’s DOE presentation, slide 22](https://www.energy.gov/sites/default/files/2024-11/bto-peer-2024-39148-39165-connected-communities-natl-coordinator-regnier-francik.pdf#page=22) |
